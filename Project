@@ -1,0 +1,192 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Sound of a Fair Future | UK Music Education Framework</title>
+<style>
+:root{
+  /* New colour scheme – muted teal & warm gray */
+  --primary:#006d77;          /* deep teal */
+  --primarySoft:#e0fbfc;     /* very light teal */
+  --ink:#212529;             /* dark gray for text */
+  --muted:#495057;           /* medium gray */
+  --card:#ffffff;            /* keep cards white */
+  --shadow:0 10px 24px rgba(0,0,0,0.1);
+}
+
+/* Global */
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f8f9fa;
+  color:var(--ink);
+  line-height:1.65;
+}
+a{color:var(--primary)}
+a:focus{
+  outline:3px solid #99c9d4;
+  outline-offset:2px;
+}
+
+/* Top bar */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:#ffffff;
+  border-bottom:4px solid var(--primary);
+}
+.topbar-inner{
+  padding:14px 10%;
+  display:flex;gap:16px;flex-wrap:wrap;
+  align-items:center;justify-content:space-between;
+}
+
+/* Branding */
+.brand{display:flex;flex-direction:column;gap:4px}
+.brand-title{
+  font-size:1.05rem;font-weight:700;
+  color:var(--primary);letter-spacing:.03em;
+}
+.brand-sub{font-size:.9rem;color:var(--muted)}
+
+/* Navigation */
+.nav{
+  display:flex;gap:14px;flex-wrap:wrap;
+  align-items:center;justify-content:flex-end;
+}
+.nav a{
+  text-decoration:none;font-size:.9rem;
+  padding:8px 10px;border:2px solid var(--primary);
+  border-radius:999px;background:#ffffff;
+}
+.nav a:hover{background:var(--primarySoft)}
+
+/* Slides */
+.slide{
+  padding:64px 10%;
+  border-bottom:4px solid var(--primary);
+  background:linear-gradient(180deg,#ffffff 0%,#ffffff 70%,var(--primarySoft) 100%);
+}
+
+/* Panels */
+.panel{
+  background:var(--card);
+  border:3px solid var(--primary);
+  border-radius:18px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.panel-head{padding:18px}
+
+/* Kicker */
+.kicker{
+  display:inline-block;font-size:.85rem;
+  color:var(--primary);font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;
+  background:var(--primarySoft);
+  padding:6px 10px;border-radius:999px;
+}
+
+/* Headings */
+h1,h2,h3{
+  margin:12px 0 10px;
+  color:var(--primary);
+  line-height:1.18;
+}
+h1{font-size:2rem}
+h2{font-size:1.65rem}
+h3{font-size:1.15rem}
+
+/* Text */
+.lead{margin:0 0 10px;color:var(--ink);font-size:1.02rem}
+.meta{margin:0;color:var(--muted);font-size:.95rem}
+
+/* Layout */
+.two-col{
+  display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:16px;
+}
+@media (max-width:980px){.two-col{grid-template-columns:1fr}}
+
+.callout{
+  margin-top:14px;border-left:8px solid var(--primary);
+  background:#ffffff;border-radius:14px;
+  box-shadow:var(--shadow);padding:14px 16px;
+}
+.embed-wrap{padding:14px 18px 22px}
+
+/* Footer */
+footer{
+  padding:48px 10%;
+  background:#ffffff;
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="brand-title">The Sound of a Fair Future</div>
+      <div class="brand-sub">UK Music Education Communication Framework</div>
+    </div>
+    <nav class="nav" aria-label="site navigation">
+      <a href="#beatles">Beatles Artifact</a>
+      <a href="#references">References</a>
+    </nav>
+  </div>
+</div>
+
+<section id="beatles" class="slide" aria-label="Beatles Artifact Slide">
+  <div class="panel">
+    <div class="panel-head">
+      <span class="kicker">UK Artist Artifact</span>
+      <h2>The Beatles | Abbey Road Interactive Visual</h2>
+      <p class="lead">
+        This interactive artifact functions as a cultural anchor for the project…
+      </p>
+      <p class="meta">
+        Use this artifact to prompt discussion of cultural capital, equitable provision…
+      </p>
+      <div class="callout">
+        Discussion prompt: What changes when we treat music education as public infrastructure rather than optional enrichment?
+      </div>
+    </div>
+    <div class="embed-wrap">
+      <!-- CodePen embed (unchanged) -->
+      <p class="codepen" data-height="300" data-default-tab="html,result"
+         data-slug-hash="WExxjy" data-pen-title="Abbey Road - Page Curl"
+         data-user="ainalem"
+         style="height:300px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;border:2px solid var(--primary);margin:1em 0;padding:1em;background:#fff;">
+        <span>See the Pen <a href="https://codepen.io/ainalem/pen/WExxjy">Abbey</a> Road - Page Curl by Mikael Ainalem (<a href="https://codepen.io/ainalem">@ainalem</a>) on <a href="https://codepen.io">CodePen</a>.</span>
+      </p>
+      <div class="callout">
+        Image credit and interaction credit: Mikael Ainalem, CodePen.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="references" class="slide" aria-label="References Slide">
+  <div class="panel">
+    <div class="panel-head">
+      <span class="kicker">APA References</span>
+      <h2>References</h2>
+      <p class="meta">Key sources aligned with the Sound of a Fair Future framework.</p>
+    </div>
+    <div class="embed-wrap">
+      <p>Bath, N., Daubney, A., Mackrill, D., &amp; Spruce, G. (2020). The declining place of music education in schools in England. <em>Children &amp; Society</em>, 34(4), 443–457. <a href="https://doi.org/10.1111/chso.12386">https://doi.org/10.1111/chso.12386</a></p>
+      <p>Fullan, M. (2016). <em>The new meaning of educational change</em> (5th ed.). Teachers College Press.</p>
+      <p>Warwick Commission. (2015). <em>Enriching Britain: Culture, creativity and growth</em>. The University of Warwick.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p class="meta">Built for CodePen deployment. New teal‑based palette, light gray background.</p>
+</footer>
+
+<script async src="https://public.codepenassets.com/embed/index.js"></script>
+</body>
+</html>
+```
